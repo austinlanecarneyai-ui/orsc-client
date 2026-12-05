@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "rscx",
-  "client_version": 10090,
-  "label": "Launcher 0.6.1: confirm-email notice",
-  "published": "2026-11-04T13:18:29Z",
-  "base": "https://austinlanecarneyai-ui.github.io/orsc-client/clients/rscx/10090/files/",
+  "client_version": 10095,
+  "label": "",
+  "published": "2026-12-05T23:37:08Z",
+  "base": "https://austinlanecarneyai-ui.github.io/orsc-client/clients/rscx/10095/files/",
   "files": [
     {
       "path": "Cache/MD5.SUM",
@@ -203,8 +203,8 @@
     },
     {
       "path": "Cache/config.txt",
-      "size": 195,
-      "sha256": "8a6989bbf8e3b33b1b41a698fa8453c5cdc23593dd31210e9e448be465a210d6"
+      "size": 208,
+      "sha256": "662042337e271ee73a43f5d54757c43af911c4fba03701ad6d1c3714041184ba"
     },
     {
       "path": "Cache/enhanced/ambience/ambient_bubbling_noises__0832.ogg",
@@ -1468,8 +1468,8 @@
     },
     {
       "path": "Cache/video/Authentic_Landscape.orsc",
-      "size": 986187,
-      "sha256": "9af19998688c726cc1c85a32ace21ec3a93e23959c66ed382c5a22f473917821"
+      "size": 1002877,
+      "sha256": "661907d50a79e06d6e79f00ff3793685d959f8e9a15587e0291186928a893bb0"
     },
     {
       "path": "Cache/video/Authentic_Sprites.orsc",
@@ -1495,6 +1495,11 @@
       "path": "Cache/video/models.orsc",
       "size": 2098827,
       "sha256": "62b2bb8cc7036bdaa3565ac0b073b81da5a06e0c3d1e3b7f44614151e8e90c65"
+    },
+    {
+      "path": "Cache/video/spritepacks/Banishing.osar",
+      "size": 19938,
+      "sha256": "773d5a03b141571736c6ab8cf92d97ef483211d3fa39b023106144dfcd4e84ac"
     },
     {
       "path": "Cache/video/spritepacks/CarpetFray.osar",
@@ -1578,8 +1583,8 @@
     },
     {
       "path": "Open_RSC_Client.jar",
-      "size": 3965683,
-      "sha256": "77d24ada1de74555ea09fc24f3320c9e1f09719c57be6ed0dfe5eb4b28dc2610"
+      "size": 4021925,
+      "sha256": "7dd5b104a190d392d24a085598ad23bfbb9cc4c063ea50a8e81759711e163d1b"
     },
     {
       "path": "discord-rpc.jar",
@@ -1605,8 +1610,8 @@
   ],
   "runtime": {
     "path": "runtime.zip",
-    "size": 40318533,
-    "sha256": "3398b4337a83663bf46e2741857f57b2e94e458618f22d7ce5aeda8e418b6fb0"
+    "size": 40088949,
+    "sha256": "75c30ae7b4f57d5a61b929d96a86627820aeb5bfbf40c50f4d6e2581bbfde508"
   },
-  "content": "c59e568536818992"
+  "content": "1b18a9295e04d027"
 }
