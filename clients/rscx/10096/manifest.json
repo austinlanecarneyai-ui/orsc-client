@@ -4,7 +4,7 @@
   "client_version": 10096,
   "label": "",
   "published": "2026-12-06T01:32:02Z",
-  "base": "https://austinlanecarneyai-ui.github.io/orsc-client/clients/rscx/10096/files/",
+  "base": "https://rsclassic-continuum.github.io/clients/rscx/10096/files/",
   "files": [
     {
       "path": "Cache/MD5.SUM",
