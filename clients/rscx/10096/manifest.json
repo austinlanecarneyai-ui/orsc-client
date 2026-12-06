@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "rscx",
-  "client_version": 10091,
-  "label": "10091: Grand Exchange window, titles, orange subscriber names",
-  "published": "2026-11-14T04:14:36Z",
-  "base": "https://austinlanecarneyai-ui.github.io/orsc-client/clients/rscx/10091/files/",
+  "client_version": 10096,
+  "label": "",
+  "published": "2026-12-06T00:33:38Z",
+  "base": "https://austinlanecarneyai-ui.github.io/orsc-client/clients/rscx/10096/files/",
   "files": [
     {
       "path": "Cache/MD5.SUM",
@@ -203,8 +203,8 @@
     },
     {
       "path": "Cache/config.txt",
-      "size": 195,
-      "sha256": "8a6989bbf8e3b33b1b41a698fa8453c5cdc23593dd31210e9e448be465a210d6"
+      "size": 221,
+      "sha256": "10e1daecae984d47e73ace355878abddc1e7ee2b6ccc4c6d67a99e96cfa5275a"
     },
     {
       "path": "Cache/enhanced/ambience/ambient_bubbling_noises__0832.ogg",
@@ -1468,8 +1468,8 @@
     },
     {
       "path": "Cache/video/Authentic_Landscape.orsc",
-      "size": 986187,
-      "sha256": "9af19998688c726cc1c85a32ace21ec3a93e23959c66ed382c5a22f473917821"
+      "size": 1002877,
+      "sha256": "661907d50a79e06d6e79f00ff3793685d959f8e9a15587e0291186928a893bb0"
     },
     {
       "path": "Cache/video/Authentic_Sprites.orsc",
@@ -1497,9 +1497,19 @@
       "sha256": "62b2bb8cc7036bdaa3565ac0b073b81da5a06e0c3d1e3b7f44614151e8e90c65"
     },
     {
+      "path": "Cache/video/spritepacks/Banishing.osar",
+      "size": 19938,
+      "sha256": "773d5a03b141571736c6ab8cf92d97ef483211d3fa39b023106144dfcd4e84ac"
+    },
+    {
       "path": "Cache/video/spritepacks/CarpetFray.osar",
       "size": 5256,
       "sha256": "13a1eee6d5be5ca69f71153e18555ca22cd7cedeeb929d6d40942c17b9351210"
+    },
+    {
+      "path": "Cache/video/spritepacks/Christmas.osar",
+      "size": 739,
+      "sha256": "785c46ff331ff9d1c2a06ee7b6480418b7fa0dc6223e62a87943c7f7f2755ec9"
     },
     {
       "path": "Cache/video/spritepacks/DeadBranch.osar",
@@ -1578,8 +1588,8 @@
     },
     {
       "path": "Open_RSC_Client.jar",
-      "size": 4012380,
-      "sha256": "4fede731c3522719bd0317a2ae473b977c755414580e17f8bfd7d82313de629c"
+      "size": 4023341,
+      "sha256": "9542829fe542e654795596fd227e3b7023bd1d1da25bc151f89c831bf617561c"
     },
     {
       "path": "discord-rpc.jar",
@@ -1608,5 +1618,5 @@
     "size": 40088949,
     "sha256": "75c30ae7b4f57d5a61b929d96a86627820aeb5bfbf40c50f4d6e2581bbfde508"
   },
-  "content": "9c88ac380c44a0a1"
+  "content": "2b647d073fcb0767"
 }
