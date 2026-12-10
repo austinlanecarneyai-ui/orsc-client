@@ -1,8 +1,8 @@
 {
-  "client_version": 10098,
+  "client_version": 10099,
   "apk": "rs-classic-continuum.apk",
-  "size": 2640470,
-  "sha256": "1e05015e8545fe2d8fa398c1e9635928595ebb5fda664ca4a8d2ad84b6ecb8ec",
+  "size": 2666946,
+  "sha256": "951d2032a441a9aa4ac2795be47f0de4ac2c16523d897e70cf5dc629a0e7db5d",
   "package": "com.rsclassiccontinuum.client",
-  "published": "2026-12-07T11:56:28Z"
+  "published": "2026-12-10T08:02:16Z"
 }
