@@ -1,8 +1,8 @@
 {
   "channel": "rscx",
-  "client_version": 10100,
-  "content": "57477726362f5dba",
+  "client_version": 10101,
+  "content": "c98ba8e0679a2390",
   "label": "",
-  "published": "2026-12-10T11:48:01Z",
-  "manifest": "10100/manifest.json"
+  "published": "2026-12-10T20:29:03Z",
+  "manifest": "10101/manifest.json"
 }
